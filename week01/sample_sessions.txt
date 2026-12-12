@@ -1,0 +1,48 @@
+Sample session 1 — requested food/travel example (limit 180)
+Input:
+120
+food
+80
+travel
+done
+Output summary:
+Entries: 2
+Category totals:
+  food: 120.00
+  travel: 80.00
+Total: 200.00
+Limit: 180.00
+Warning: over budget by 20.00
+
+Sample session 2 — exact limit (limit 50)
+Input:
+20
+food
+30
+books
+done
+Output summary:
+Entries: 2
+Category totals:
+  books: 30.00
+  food: 20.00
+Total: 50.00
+Limit: 50.00
+No warning is printed.
+
+Sample session 3 — invalid entries and rounding (limit 10)
+Input:
+1.005
+food
+abc
+travel
+-2
+food
+done
+Output summary:
+Entries: 1
+Category totals:
+  food: 1.01
+Total: 1.01
+Limit: 10.00
+The invalid entries are reported and skipped; the prior valid entry remains.
