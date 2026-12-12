@@ -1,0 +1,32 @@
+{
+  "accepted_records": [
+    {
+      "name": "Café mug",
+      "price": "4.25",
+      "quantity": 2,
+      "sku": "J-101",
+      "stock_value": "8.50"
+    },
+    {
+      "name": "Desk, organizer",
+      "price": "0.00",
+      "quantity": 0,
+      "sku": "J-102",
+      "stock_value": "0.00"
+    }
+  ],
+  "product_stock_value": [
+    {
+      "name": "Café mug",
+      "sku": "J-101",
+      "stock_value": "8.50"
+    },
+    {
+      "name": "Desk, organizer",
+      "sku": "J-102",
+      "stock_value": "0.00"
+    }
+  ],
+  "rejected_rows": [],
+  "total_stock_value": "8.50"
+}

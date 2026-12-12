@@ -1,0 +1,60 @@
+{
+  "accepted_records": [
+    {
+      "name": "Canvas, blue",
+      "price": "12.50",
+      "quantity": 4,
+      "sku": "A-100",
+      "stock_value": "50.00"
+    },
+    {
+      "name": "Reusable bottle",
+      "price": "7.25",
+      "quantity": 8,
+      "sku": "B-200",
+      "stock_value": "58.00"
+    },
+    {
+      "name": "Café mug",
+      "price": "9.99",
+      "quantity": 3,
+      "sku": "C-300",
+      "stock_value": "29.97"
+    }
+  ],
+  "product_stock_value": [
+    {
+      "name": "Canvas, blue",
+      "sku": "A-100",
+      "stock_value": "50.00"
+    },
+    {
+      "name": "Reusable bottle",
+      "sku": "B-200",
+      "stock_value": "58.00"
+    },
+    {
+      "name": "Café mug",
+      "sku": "C-300",
+      "stock_value": "29.97"
+    }
+  ],
+  "rejected_rows": [
+    {
+      "reason": "duplicate SKU; first valid row is kept",
+      "row": 5,
+      "sku": "A-100"
+    },
+    {
+      "reason": "quantity must be nonnegative",
+      "row": 6,
+      "sku": "D-400"
+    },
+    {
+      "reason": "price must be finite and nonnegative",
+      "row": 7,
+      "sku": "E-500"
+    }
+  ],
+  "total_stock_value": "137.97"
+}

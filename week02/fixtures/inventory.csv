@@ -1,0 +1,7 @@
+sku,name,quantity,price
+A-100,"Canvas, blue",4,12.50
+B-200,Reusable bottle,8,7.25
+C-300,Café mug,3,9.99
+A-100,Duplicate canvas,1,12.50
+D-400,Desk lamp,-2,18.00
+E-500,Notebook,5,NaN

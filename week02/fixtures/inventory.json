@@ -1,0 +1,14 @@
+[
+  {
+    "sku": "J-101",
+    "name": "Café mug",
+    "quantity": 2,
+    "price": "4.25"
+  },
+  {
+    "sku": "J-102",
+    "name": "Desk, organizer",
+    "quantity": 0,
+    "price": "0.00"
+  }
+]
