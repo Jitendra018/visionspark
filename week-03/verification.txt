@@ -1,0 +1,25 @@
+Week 3 verification record
+==========================
+
+Environment: Python 3.12.10 (Windows)
+Date: 2026-12-20
+
+Command: python -m unittest discover -s tests -v
+Result: PASS (6 tests)
+
+test_duplicate_ids_are_rejected ... ok
+test_duplicate_return_does_not_change_stock ... ok
+test_issue_and_return_restore_available_units ... ok
+test_issue_without_available_units_changes_nothing ... ok
+test_unknown_equipment_is_rejected ... ok
+test_unknown_student_does_not_change_stock ... ok
+
+Ran 6 tests in 0.001s
+OK
+
+Command: python main.py
+Result: PASS
+
+Asha borrowed Digital multimeter
+Available units: 1
+Available units after return: 2

@@ -41,6 +41,8 @@ The tests cover successful issue and return, unavailable equipment, unknown
 identifiers, duplicate IDs, and duplicate returns. Failures check the visible
 stock state to ensure rejected operations do not mutate it.
 
+Recorded passing test and sample run output is in [`verification.txt`](verification.txt).
+
 ## Class relationship diagram
 
 ```mermaid
