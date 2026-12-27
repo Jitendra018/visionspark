@@ -1,0 +1,7 @@
+inventory.db
+inventory.db-journal
+inventory.db-shm
+inventory.db-wal
+.venv/
+__pycache__/
+*.py[cod]
